@@ -30,6 +30,10 @@
 </tr>
 </table>
 
+## 시연 영상
+
+https://github.com/user-attachments/assets/0743e701-de08-49cf-9033-bd788b5be4e8
+
 ## 테스트 환경
 
 - **Pleos Connect 에뮬레이터 v2.1.0** (Android 14 / API 34, Automotive, x86_64), 화면 **2560×1440**, 밀도 160(mdpi), 12.8인치
