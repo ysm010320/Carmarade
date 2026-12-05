@@ -13,6 +13,23 @@
 | 구성 | Android 앱(Kotlin) + 방 서버(Node.js, `server/`) |
 | APK | `apk/Means_Carmarade_release.apk` (release 서명) |
 
+## 화면
+
+<table>
+<tr>
+<td width="50%"><img src="docs/media/home.jpg"><br><sub>홈</sub></td>
+<td width="50%"><img src="docs/media/community.jpg"><br><sub>커뮤니티 · 모집 중인 방</sub></td>
+</tr>
+<tr>
+<td><img src="docs/media/members.jpg"><br><sub>멤버 · 경로 수락 · 출발</sub></td>
+<td><img src="docs/media/drive-profile-menu.jpg"><br><sub>동행 주행 · 통화 · 음성 메시지 · 위치 보기</sub></td>
+</tr>
+<tr>
+<td><img src="docs/media/pleos-navi.jpg"><br><sub>Pleos 내비 경로 후보</sub></td>
+<td><img src="docs/media/record.jpg"><br><sub>동행 기록</sub></td>
+</tr>
+</table>
+
 ## 테스트 환경
 
 - **Pleos Connect 에뮬레이터 v2.1.0** (Android 14 / API 34, Automotive, x86_64), 화면 **2560×1440**, 밀도 160(mdpi), 12.8인치
